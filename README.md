@@ -49,5 +49,3 @@ Running the pipeline saves:
 - a makespan scaling plot
 - a static trajectory figure
 - a short GIF showing one successful multi-agent plan over time
-
-The implementation is intentionally compact. It is meant to be easy to inspect, explain, and adapt during an interview or research replication discussion.
